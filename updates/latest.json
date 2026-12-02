@@ -1,17 +1,18 @@
 ﻿{
-    "releasedAt":  "2026-11-12T19:33:02Z",
-    "sessionKey":  "v1Yl+22PZKFeemBYmdy38g==:cNgrHy87lGfSjFnHa/RlTeQzt+b+WyKO473NHD1K/Ppl4sHtMW4GK87vtwse/PkTmoM9v1soPkoQBdyuBaKCbAGx5PbS/9arx3/GuBvbDCPWppmtljBc0fDmN7HqTsykTscOD/j4m2U2zrk7ZTHZfTOUOO+gwbuqBtkhq1O1E+opAGU6LNd71hGL8/pl5FUlenU3nAMQDpQuqdBkdvlFjTaTSRF3Wb1oxGiS7L7v9kYF250IyLqj++mJH3Puys/K7pcVYcWYacMj7QXoOXJIsJzYJrsUoRZtdji1eP12VxTnH/7ulmzoNUY4VWPBwSAgMf1Cx/ZBq0P7aVpaS6sA/w==",
+    "url":  "https://bydstats.com/updates/byd-stats-v1.3.86-b272.zip",
     "storeUrl":  {
                      "android":  "https://play.google.com/store/apps/details?id=com.bydstats.app",
                      "ios":  "https://apps.apple.com/app/id6778934996"
                  },
+    "build":  272,
+    "minAppVersion":  "1.6.0",
+    "releasedAt":  "2026-12-02T22:51:19Z",
+    "version":  "1.3.86",
     "minNativeBuild":  {
-                           "android":  254,
-                           "ios":  31
+                           "android":  256,
+                           "ios":  37
                        },
-    "changelog":  "Mejoras de estabilidad y correcciones",
-    "url":  "https://bydstats.com/updates/byd-stats-v1.3.84.zip",
-    "checksum":  "8a930df8edbe8c602df4e1709047e80124ef076b620f0007ba4d342c0b565d8f589641c1a8db1bce849b9dacd549ec1952a7ba3b652017a144230463f134b52c83c5d7598424d8913a27c9cec00a69b6bbb71793a78b3d39b78ecdba6098700769e598782775e391c22efa98eb88f0d3ed40ffe72a1280b7147bd1c3690611990feddd6907fc00ec09f7c474718d40dea020f2bccdaca22867c2f75616d5c62ce321f55611d84c1b8daea913cac9b28442f4ad3840ea5bda0d2c21158419ee4d57f9db7f9c27325d511af4b27a246c3478fe19eed9fec8cacdc02e376269e283748490ce213c4c0644f5f6ecde56085d590870b05f465529632afad890c50397",
-    "version":  "1.3.84",
-    "minAppVersion":  "1.6.0"
+    "sessionKey":  "r5v2tU60x4y5heyG3exCjw==:uK++lGbt0kJIImVp+B9KHdcDBmC6lgASUsbbAEmMjQmeIp1tpJ6/hpPqxLwDfMiGdGN1x43G9oDO3U6X2EJbIavDtxgUJ7RP+YdGv5WqJj9kRROUUVbQ/SGR+kkNBRUI5orEIrVOs9ER4TZbYF4PMPI7ca26GmTW0W/Intzdr/X8zRXB/wIT9I9IpnXqxj/myxHTeV3neGUX1a057SITk9wR9QIByNdUwumAOmtBIBZsVxjYi9ZizlPdw0i8q/xkQKrA0UHgmK1rHQ6KK85WpDBc5CgD1uyMQiHA2Tr4fHiuZ6r3ePwzKy4jnQSW8GWtsn4kWexdB6lHHoyngwADIw==",
+    "changelog":  "OTA Release v1.3.86",
+    "checksum":  "92ff7bdda1a15ff71f973b7184d6828b6560f4cc1e2cb85d8b7b39654621a1a9ff88d1493d2131ac9e31ba9d9c7becc03c72ee5383acf9a32cfff45d6048147843694c3c6d13059dc771c303b60779aecd522b98e9738a0007da9289d348ae4af9ae2f7e7f60de74b1df77424890e653c2195eade610a355a79fbced8fba909bf31bc849afed5ea84f76fd73b3e831d7669d5fb1ddeb200cfba93856a600c92f71aee7565c3edfc4f44877b3a4dd5b14abbf0d08d5ede9ae0820c7957cfcd0603eec0d7d14cf8fb50b984702c4f67c87ce2c30b6b45c5eabbafde4dec20c55c5a12dbfa9f411cca3b59e0a57f54a7999ff1282027b06afda46f154704b60c5ea"
 }
