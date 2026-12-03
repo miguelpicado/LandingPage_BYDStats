@@ -1,18 +1,18 @@
 ﻿{
-    "url":  "https://bydstats.com/updates/byd-stats-v1.3.86-b272.zip",
+    "url":  "https://bydstats.com/updates/byd-stats-v1.3.87-b274.zip",
     "storeUrl":  {
                      "android":  "https://play.google.com/store/apps/details?id=com.bydstats.app",
                      "ios":  "https://apps.apple.com/app/id6778934996"
                  },
-    "build":  272,
+    "build":  274,
     "minAppVersion":  "1.6.0",
-    "releasedAt":  "2026-12-02T22:51:19Z",
-    "version":  "1.3.86",
+    "releasedAt":  "2026-12-03T13:04:46Z",
+    "version":  "1.3.87",
     "minNativeBuild":  {
                            "android":  256,
                            "ios":  37
                        },
-    "sessionKey":  "r5v2tU60x4y5heyG3exCjw==:uK++lGbt0kJIImVp+B9KHdcDBmC6lgASUsbbAEmMjQmeIp1tpJ6/hpPqxLwDfMiGdGN1x43G9oDO3U6X2EJbIavDtxgUJ7RP+YdGv5WqJj9kRROUUVbQ/SGR+kkNBRUI5orEIrVOs9ER4TZbYF4PMPI7ca26GmTW0W/Intzdr/X8zRXB/wIT9I9IpnXqxj/myxHTeV3neGUX1a057SITk9wR9QIByNdUwumAOmtBIBZsVxjYi9ZizlPdw0i8q/xkQKrA0UHgmK1rHQ6KK85WpDBc5CgD1uyMQiHA2Tr4fHiuZ6r3ePwzKy4jnQSW8GWtsn4kWexdB6lHHoyngwADIw==",
-    "changelog":  "OTA Release v1.3.86",
-    "checksum":  "92ff7bdda1a15ff71f973b7184d6828b6560f4cc1e2cb85d8b7b39654621a1a9ff88d1493d2131ac9e31ba9d9c7becc03c72ee5383acf9a32cfff45d6048147843694c3c6d13059dc771c303b60779aecd522b98e9738a0007da9289d348ae4af9ae2f7e7f60de74b1df77424890e653c2195eade610a355a79fbced8fba909bf31bc849afed5ea84f76fd73b3e831d7669d5fb1ddeb200cfba93856a600c92f71aee7565c3edfc4f44877b3a4dd5b14abbf0d08d5ede9ae0820c7957cfcd0603eec0d7d14cf8fb50b984702c4f67c87ce2c30b6b45c5eabbafde4dec20c55c5a12dbfa9f411cca3b59e0a57f54a7999ff1282027b06afda46f154704b60c5ea"
+    "sessionKey":  "PSlZQMqg6X/NIUQylA24tA==:WWdXZyDx+wk/sBA4flVFoJpuLP6XD05cihye37YJV+pF9Z8WvyXe72S6D/r7bSTyYMgenPu7I8DN/7r5V3qzHOek/yXDZX36RPDjWEQhbgurc5A3LWzmYbeIDLnBDurlkzKzUXbXCtoqsdFCDnIShx/caR9rfv9id+GwX498OvK6XXQtupDdRDeBnn2QN1YuSxEd0epzCc7+4I3145/rULPutmSVC4WVkTcRYcPR2ClcNb7mdENsPmZXCiAmxU4VnmpEbSND9ILRdC8pvidY1of7ngF+K95aPw1fXuzACz7Eibufwa27dbVr5G/QARQRIJHkApMwl/0UaTYp9ppCUQ==",
+    "changelog":  "Mejoras de seguridad y estabilidad general.",
+    "checksum":  "255bc097dda70377f13fabad496ba7864c6379c6245ef35192548c51f92760db182be69a12851f5775ffa4ff9256d8f3aac3f160c2f08f070a1b72888101fc20845f688f09263f4b692b63cf2f282f674bc0e6af33ec24ab1209e5884bb06fe5b4082df9e9184185a6c3cdf02852efe68211e10ae2d1db2de12791e04bbdc4a13755f54f33952829d5088821032fad7e1b16bf85b2ae279f19b0285291a429be5c6de0b5a5a9e8fdcd03ba161505b5e6d896640209a301745b3acceac33abea3e173308b165e919ca0fb901f4096c9e3b2dea86ec89a0c141c8d104696e7f5d4510acb7dde8949ea0e5a9379723813fe8313af37e7c157ef43d51371b14e4464"
 }
