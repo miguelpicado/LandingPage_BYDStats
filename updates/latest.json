@@ -1,18 +1,18 @@
 ﻿{
-    "url":  "https://bydstats.com/updates/byd-stats-v1.3.87-b274.zip",
+    "url":  "https://bydstats.com/updates/byd-stats-v1.3.88-b275.zip",
     "storeUrl":  {
                      "android":  "https://play.google.com/store/apps/details?id=com.bydstats.app",
                      "ios":  "https://apps.apple.com/app/id6778934996"
                  },
-    "build":  274,
+    "build":  275,
     "minAppVersion":  "1.6.0",
-    "releasedAt":  "2026-12-03T13:04:46Z",
-    "version":  "1.3.87",
+    "releasedAt":  "2026-12-03T15:27:40Z",
+    "version":  "1.3.88",
     "minNativeBuild":  {
                            "android":  256,
                            "ios":  37
                        },
-    "sessionKey":  "PSlZQMqg6X/NIUQylA24tA==:WWdXZyDx+wk/sBA4flVFoJpuLP6XD05cihye37YJV+pF9Z8WvyXe72S6D/r7bSTyYMgenPu7I8DN/7r5V3qzHOek/yXDZX36RPDjWEQhbgurc5A3LWzmYbeIDLnBDurlkzKzUXbXCtoqsdFCDnIShx/caR9rfv9id+GwX498OvK6XXQtupDdRDeBnn2QN1YuSxEd0epzCc7+4I3145/rULPutmSVC4WVkTcRYcPR2ClcNb7mdENsPmZXCiAmxU4VnmpEbSND9ILRdC8pvidY1of7ngF+K95aPw1fXuzACz7Eibufwa27dbVr5G/QARQRIJHkApMwl/0UaTYp9ppCUQ==",
-    "changelog":  "Mejoras de seguridad y estabilidad general.",
-    "checksum":  "255bc097dda70377f13fabad496ba7864c6379c6245ef35192548c51f92760db182be69a12851f5775ffa4ff9256d8f3aac3f160c2f08f070a1b72888101fc20845f688f09263f4b692b63cf2f282f674bc0e6af33ec24ab1209e5884bb06fe5b4082df9e9184185a6c3cdf02852efe68211e10ae2d1db2de12791e04bbdc4a13755f54f33952829d5088821032fad7e1b16bf85b2ae279f19b0285291a429be5c6de0b5a5a9e8fdcd03ba161505b5e6d896640209a301745b3acceac33abea3e173308b165e919ca0fb901f4096c9e3b2dea86ec89a0c141c8d104696e7f5d4510acb7dde8949ea0e5a9379723813fe8313af37e7c157ef43d51371b14e4464"
+    "sessionKey":  "s2/rM7zqHcYMEORTxICwZw==:IeWIRDioZI5DKUWOCb1MN7Z9pU0OuWfBK6oJ/YtVwtrw/I9Jz4N76NsR4EKct+qaATrpVsjz6rlm5e2BPOqzIEZARpYHl7Z7RHZGC4w8vnL36sPtgz0OsxbsJQdwkO7F9GgpQMHCVOscVX18/ddJHLBvNqqbCx+6w/Cy9FOPmcW3FYeGYX2Z0i/Ndmetd8v17QLGtQvUB6XH4DqtOKYlKZpvgee1NVIdxcOwOJXG+wiCLJfS0yrQyVHp51KR/8nfQmJdVFyvLJf+WonG8f7plPqyhn6pxuJRqvhZTafV7j2vMh0FmElrqQuiCBGlQWN79oVHpW4V5J70fNmnv3JyyA==",
+    "changelog":  "Corrige viajes de otro coche que aparecían en tu historial.",
+    "checksum":  "289da165b658c27c58b1c70a36cbc9fbb38cae1b55a740c30cc04482f64562089e9ced3beb51721eaa05541d9c939226aa5d86792791f9300a3c34987cda6f1626c1818bb0d222195968bde93c87d5642488d024c8255a22c1baf87f573a8cb2b7331cfa236e192a3e4b328a76ad0951ee8d2abfe75418ff4f11c06be77069967048fa7a83f57dbafc529576b3c18bc71b5ccae7594169154deb79621007af36aa5d9663c643e5bf564c801eea4a67c121e0e340a51db9bed739ed62a7ab9dcaf3ff9772aabb2921796e068b2e42de4a03520a9608bba94fd954bb30c7d529236b8777231274b14cc64efbffa12737539b81017a1ac7bb0ae64df5055be514b4"
 }
