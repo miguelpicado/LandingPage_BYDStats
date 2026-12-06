@@ -1,18 +1,18 @@
 ﻿{
-    "url":  "https://bydstats.com/updates/byd-stats-v1.3.89-b276.zip",
+    "url":  "https://bydstats.com/updates/byd-stats-v1.3.90-b281.zip",
     "storeUrl":  {
                      "android":  "https://play.google.com/store/apps/details?id=com.bydstats.app",
                      "ios":  "https://apps.apple.com/app/id6778934996"
                  },
-    "build":  276,
+    "build":  281,
     "minAppVersion":  "1.6.0",
-    "releasedAt":  "2026-12-06T09:57:43Z",
-    "version":  "1.3.89",
+    "releasedAt":  "2026-12-06T21:53:00Z",
+    "version":  "1.3.90",
     "minNativeBuild":  {
                            "android":  256,
                            "ios":  37
                        },
-    "sessionKey":  "QT2YMynNXhbHirFJU/o7hA==:B8LzrbsMp2sZV6jFtWzc+yjGzqxI8ZPC1l18xfYVoft6xnmQXyNzg5VqIeFgZQLPf7+7254D5IC5dm4lr3VeyX49VRcRh/hm3Jw3BNm+e7dYLv92OBpWv7LaXUp205EUwad130G5F+ClQZh+41px4kqzTETKY8ZqCTuZ0G4KvM4SjsIOGeNdGhKh4z1/6MutLZmNzdX5h72HZGnFR7gl9HILpALxLkz4X2RaS32tqA5LkfRyCQifmsENkrAg1V81DVCEUsYfIfxUvnMQj0Y/5aH3CmW5RkKnQ6/M7fpbBz/M2I9oaE+Z2h6l6ItaqaMMBq7G9sxD62akidWDhPqN8w==",
-    "changelog":  "OTA Release v1.3.89",
-    "checksum":  "9091a5f97c7506bbabf9934af5826a469203f415a08e2199057357ea50bdd85d15effc24ea38ab71cbbebada898bc9a65988da63dd71081db0c39e04cbae5cc7565b8e53f5bdb23e499cdf8813a7e5e623f4cb097a313e8cd591c141137eded64e2da2de5ef928ae3afd5956bdeac245e83ee27ff8ad3a284db1dd97e0c18013522312a90a56a582cdec3520a6e46a5e42166f870942f1c3e49090d421b758143d4dead0bb0e46783d673a0fafa63ddc8f549cbd9eb636e42faf75c38a3817c3470c15ee9247d5983e554c82576431c8ec4f86995b9621b93cdf37179dc1fe456d855d92142257296d4f1fd04d54873a454eb75b5f130a3d5568a3efc5359bc5"
+    "sessionKey":  "jJMdeL+yGLDlPQGGpLCL+Q==:N3JUnKIQWuDeQFmi7UG+eBwwI6WBpo8dEwHxV5u+KOrlTqNzb8GyGD3VHY4DISkcgFNyrO2mSUU87liLk7SHETnVglSoci6zURtCYp+8f4KK3rDBzY0eUGLgXQEirHE3Z0avdnGdCdzf/7rkosDZsUjLfCknBsJ2C1gAEOVuBTaGegi5eejIv0FNWJN4rU9Rz43IvHVYKQ33zJDGW1pyYb4g4rHfx8i6zeXYrJySLICTukzHJjzVR0T76sFgGo+lIxqCcodVejDlHHKG/paqDJ0sbgvcgehCikm5JezFy3to+Fd1d9Lc8lVzIDFjCqcQpTpdMyWi/bhXcbaeqQ2lXA==",
+    "changelog":  "OTA Release v1.3.90",
+    "checksum":  "2182337457ff9ad79bbbe7f04774bb950603b45d292f99ad1406f1189c3f602a9b901ff97bd479d26e084da9fb36b9cd34df40af5d9745291be931c5f0e0f469ac4f860a114bcdf7d9baeafc22c1667a411a423960a20b6a7153d854e685ce7f55cb9ac622a19508433c8c4fc70782b3ee7e1ad4b8178cea92a654b8cf46df46020360205a9b562ad2545ee525b7ea08d13583ceee0955c05c46acd72b2b64c25251b6a31040e2c2dfa4686dfb5394c354399e0e168328c998a83a63a3212e4604fb9f82bd6e7b92a33402754ffdb599e3714593fee1daf5337b54a17fb5545e5f0118dcc9579c72703016e4060247549e7d264dd4aad9200743a8f2650756ee"
 }
