@@ -1,18 +1,18 @@
 ﻿{
-    "url":  "https://bydstats.com/updates/byd-stats-v1.3.90-b281.zip",
+    "url":  "https://bydstats.com/updates/byd-stats-v1.3.91-b288.zip",
     "storeUrl":  {
                      "android":  "https://play.google.com/store/apps/details?id=com.bydstats.app",
                      "ios":  "https://apps.apple.com/app/id6778934996"
                  },
-    "build":  281,
+    "build":  288,
     "minAppVersion":  "1.6.0",
-    "releasedAt":  "2026-12-06T21:53:00Z",
-    "version":  "1.3.90",
+    "releasedAt":  "2026-12-10T16:31:49Z",
+    "version":  "1.3.91",
     "minNativeBuild":  {
                            "android":  256,
                            "ios":  37
                        },
-    "sessionKey":  "jJMdeL+yGLDlPQGGpLCL+Q==:N3JUnKIQWuDeQFmi7UG+eBwwI6WBpo8dEwHxV5u+KOrlTqNzb8GyGD3VHY4DISkcgFNyrO2mSUU87liLk7SHETnVglSoci6zURtCYp+8f4KK3rDBzY0eUGLgXQEirHE3Z0avdnGdCdzf/7rkosDZsUjLfCknBsJ2C1gAEOVuBTaGegi5eejIv0FNWJN4rU9Rz43IvHVYKQ33zJDGW1pyYb4g4rHfx8i6zeXYrJySLICTukzHJjzVR0T76sFgGo+lIxqCcodVejDlHHKG/paqDJ0sbgvcgehCikm5JezFy3to+Fd1d9Lc8lVzIDFjCqcQpTpdMyWi/bhXcbaeqQ2lXA==",
-    "changelog":  "OTA Release v1.3.90",
-    "checksum":  "2182337457ff9ad79bbbe7f04774bb950603b45d292f99ad1406f1189c3f602a9b901ff97bd479d26e084da9fb36b9cd34df40af5d9745291be931c5f0e0f469ac4f860a114bcdf7d9baeafc22c1667a411a423960a20b6a7153d854e685ce7f55cb9ac622a19508433c8c4fc70782b3ee7e1ad4b8178cea92a654b8cf46df46020360205a9b562ad2545ee525b7ea08d13583ceee0955c05c46acd72b2b64c25251b6a31040e2c2dfa4686dfb5394c354399e0e168328c998a83a63a3212e4604fb9f82bd6e7b92a33402754ffdb599e3714593fee1daf5337b54a17fb5545e5f0118dcc9579c72703016e4060247549e7d264dd4aad9200743a8f2650756ee"
+    "sessionKey":  "yvJGbpaZwu6nYHAaJGVDgg==:W8k/fHmda7ytl6zGyUilz/cUX7qG05MKBVNrFDS5VUA5VS0TxCN8831lKwMlxu/dXzkiVoQaPCTCwbZFr9KBvhUKTSebygC2InANno1nY3HAG6eRC4GdcAeh4hkM3pejrXJ9HqFyDc5Jc206Wef3+TOQhYf8vX1rVa8GSEp62EHa/J79DRC1ACol5Vnm/EQYMtnssvLgUNuYysmCFWphw+soDShDqfH6jOhb+PvTUa54aya8qnlZ2N5Yzjx0fugq+86DDNjriE6a8pQkmYYEeBmJPOSDtsSpWA43PwsDVK8qSqv/cNjjtJI0aSPAlntm658eYEloxIlxZ6AqcDz7fA==",
+    "changelog":  "Mejoras internas de estabilidad en el almacenamiento local de la app.",
+    "checksum":  "94875bf5490f54899a7da8695cb00209b98edc7e9aebc38fa29646808113b01ca60e9b6d054c6d9c1bc2fa8ec0d65b737bbd17ec8b5dc6e3d0fb19dc15886005b4cfb902d9ab016c8e34a35c34d37fc6f85a8173d4b8f8330612c83452d845c19402f43ce647c15ace81380d21447d057689c9449f8c43e417482fd17d4753fe5f9cb72f1d1c24c0215e12de1e8794341e272d8339e71dc8f9e6ea6c2acfb2189006af09a93e114f29baad2dc34bc3793de09e0f612f2426b26909280c14300f98c04b4cda953176b17da65e7521bb38428bd829b15d4da17eef21a9c7ea65a028abd2d78b751dabbbba0020f673e2a43279186bc9e5bf6321999d9432e3b60f"
 }
