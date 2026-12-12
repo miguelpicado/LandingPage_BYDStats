@@ -1,18 +1,18 @@
 ﻿{
-    "url":  "https://bydstats.com/updates/byd-stats-v1.3.92-b289.zip",
+    "url":  "https://bydstats.com/updates/byd-stats-v1.3.93-b296.zip",
     "storeUrl":  {
                      "android":  "https://play.google.com/store/apps/details?id=com.bydstats.app",
                      "ios":  "https://apps.apple.com/app/id6778934996"
                  },
-    "build":  289,
+    "build":  296,
     "minAppVersion":  "1.6.0",
-    "releasedAt":  "2026-12-10T21:26:34Z",
-    "version":  "1.3.92",
+    "releasedAt":  "2026-12-12T22:04:58Z",
+    "version":  "1.3.93",
     "minNativeBuild":  {
                            "android":  256,
                            "ios":  37
                        },
-    "sessionKey":  "h6cFlpoSBm58cCrzlEFH4Q==:Wzj3VjLrva4dJO2pXJQO7L/rBvC4LtuZrPMuke7VNQbeb2zQbNF7RBKE35JdT9UqyUqQuPMG6NzK3vRPkh7VT37ZL7wdR/A+OfC1fEIrUBLxTOqJc1Dueh4O4L7Sn6hJtVI6maRhofJHyC1fr9WyHSlpCuMA/7SsZyd+h+jtluM1K/avlxrYX6C8BT1w7Zle8Aaw5nXAcsD/k4pHToTenpID9FHe4k45v9Rg2UuIsJQe3b3c96UBr6xY5UrZng4f3M82hqYAkET6EV30eC1/34bGd0k4b+1Wx45+TeRPIoWdj9fr32Oks/8kzKD7PDjXLZbc+bYKzmoKrHbCGpJHrg==",
-    "changelog":  "Mejoras internas del almacenamiento local: limpieza de copias antiguas mas segura y con menos llamadas al servidor.",
-    "checksum":  "7b63ed443cd5611efab1826fc1304f340b9570c7de444e7020b2b4be82686e9dc4b7cc555ad7c082ebe1eb300ed6beebd43b92f090087601250f8cd2df6c3a9b512064d95eaf71179405c43d0c0dbcd52230b0c248d0497f02592db6a6f4acde1ad9f93381c89437ac08de7df3065c0238c0471c6c4e9e04793f1dee0245c7f42079c62bf9bc74e2397b3285264a9122a527e894cd283188a3bbb5e907dfb43c605c3fdc602d07269c223576fd0c0434c74565d4f11fb1f77b663e8c269f0b7e6dca018b4e0c9e966100d394f4e4cea31fea22f6b3feb52e7afd23e5e15b5128e844a5315810953b9540a82d05fdd6d7f9ff16c8b32d4e585d7f593281ad20e4"
+    "sessionKey":  "Nax0EcKapHcOtnSyHnFgGQ==:mZHuvZywPlEPS3Cwco9EupBNYCcuGPiKc0OmThbKB1aZMIHThZGe7SCTrnCP509JSpGYu/ePtJF74syg1gJXZ1+r85epLTL9CZDse5xXl/6XWUmswFR+rXb3Uv1oCb3OGMybDiZIYPDLW7+EG6wDegOm7j2ltA6qelM7bDbTg/o+1o+BC3VmROSvZZFEZ02BOHWcPr1tWfOTFOai8SwkDDB8TSMrs989dLbWI6oMr6BE7YpRVKTi8O6s8kzgd43OYuX3/+GMefYhgkpcLmwtgCypkA4LSkCgodJd1pFbryVxyJl1LG/zSujSaYTK4v+FXI+6Ta5VDHRR2D9ga5ZwYg==",
+    "changelog":  "Nuevo en Premium: si el coche recorre kilómetros sin que se registre el viaje, la app te avisa y puedes añadirlo en un momento con origen, destino, hora y batería. Los viajes añadidos así cuentan en kilómetros y coste.",
+    "checksum":  "a071033f3ebbace9f6955d28038afba98def616ddcb13b6a622742cb8fe19cfd5cbb148124b5bd7f56efb29bbb0dfe0ad6c8736e3a54b2a8d5dfccecc68c8f31ad7b74ce5ebd6a3a5cb29cbb00e0b908956b5b7586c340918e423036a127a32260553a7f982b27a4e052af9c83ec638c508da04d36ad0b8c5f0a6c5edb4514b658897d89c71608d1d906e2971d23a28a53862aab5f7453520dcf7371163f59c4ed124dac0a30fc5eea83658b43c3fc946a9a20194e4adc2d3dd8c30478a250ab0d58b6d2530c2b6508bab6a16e24c1f55e7d44f21186e7dc86acd642d6a9a929a63632bbdcaf2e30edb1c587bea049a61919d65f06db43ac9a6721d8a4e4d682"
 }
