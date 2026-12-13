@@ -1,18 +1,18 @@
 ﻿{
-    "url":  "https://bydstats.com/updates/byd-stats-v1.3.93-b296.zip",
+    "url":  "https://bydstats.com/updates/byd-stats-v1.3.94-b297.zip",
     "storeUrl":  {
                      "android":  "https://play.google.com/store/apps/details?id=com.bydstats.app",
                      "ios":  "https://apps.apple.com/app/id6778934996"
                  },
-    "build":  296,
+    "build":  297,
     "minAppVersion":  "1.6.0",
-    "releasedAt":  "2026-12-12T22:04:58Z",
-    "version":  "1.3.93",
+    "releasedAt":  "2026-12-13T15:43:45Z",
+    "version":  "1.3.94",
     "minNativeBuild":  {
                            "android":  256,
                            "ios":  37
                        },
-    "sessionKey":  "Nax0EcKapHcOtnSyHnFgGQ==:mZHuvZywPlEPS3Cwco9EupBNYCcuGPiKc0OmThbKB1aZMIHThZGe7SCTrnCP509JSpGYu/ePtJF74syg1gJXZ1+r85epLTL9CZDse5xXl/6XWUmswFR+rXb3Uv1oCb3OGMybDiZIYPDLW7+EG6wDegOm7j2ltA6qelM7bDbTg/o+1o+BC3VmROSvZZFEZ02BOHWcPr1tWfOTFOai8SwkDDB8TSMrs989dLbWI6oMr6BE7YpRVKTi8O6s8kzgd43OYuX3/+GMefYhgkpcLmwtgCypkA4LSkCgodJd1pFbryVxyJl1LG/zSujSaYTK4v+FXI+6Ta5VDHRR2D9ga5ZwYg==",
-    "changelog":  "Nuevo en Premium: si el coche recorre kilómetros sin que se registre el viaje, la app te avisa y puedes añadirlo en un momento con origen, destino, hora y batería. Los viajes añadidos así cuentan en kilómetros y coste.",
-    "checksum":  "a071033f3ebbace9f6955d28038afba98def616ddcb13b6a622742cb8fe19cfd5cbb148124b5bd7f56efb29bbb0dfe0ad6c8736e3a54b2a8d5dfccecc68c8f31ad7b74ce5ebd6a3a5cb29cbb00e0b908956b5b7586c340918e423036a127a32260553a7f982b27a4e052af9c83ec638c508da04d36ad0b8c5f0a6c5edb4514b658897d89c71608d1d906e2971d23a28a53862aab5f7453520dcf7371163f59c4ed124dac0a30fc5eea83658b43c3fc946a9a20194e4adc2d3dd8c30478a250ab0d58b6d2530c2b6508bab6a16e24c1f55e7d44f21186e7dc86acd642d6a9a929a63632bbdcaf2e30edb1c587bea049a61919d65f06db43ac9a6721d8a4e4d682"
+    "sessionKey":  "nH3MKY80Wgd+56ORRwT3kg==:jHWuLWKz3ljoNU2tem58j3JnaBpSsr7WMTHflGaX1kMkf/kqGU1EEqvpOKWfDKAzMc/eoD8EhBiH3caGTk6tnToR3ESAkaHVKfccBO3N4aLDh5e/WoH/SHA0+CKZMr3T/9q2hY4ag9oEMIrAY6YoLm9NTCEYnY6XLxxv8H30lhFjfanN5ndAUAcf19gldkZ8g8iZuWp/8rKh59ywxtnh9UZUJTr6+DkWLl5O1oA8vGCORbepg+n7QLBiUdOxONQrYBRlM4TLePwjOaboG5oAsd8xAEzBR+uzNjB9Az+O0Rmi1X9hU+PwtOpEmKUSQxAuMd9yHsK4ST7t/2udN5LETQ==",
+    "changelog":  "Nuevo: botón + en el histórico de viajes para añadir a mano un viaje antiguo. Mejora: las cargas duplicadas que detecta el servidor se ocultan sin perder datos y se pueden recuperar.",
+    "checksum":  "9c21930a1b49d3936d93eea91165c62140970ea613d464ab88546b087df2ab9035befaf4773639ab5050a0ec5d6d1f637bff94f01b47b2aa1bffbe57bbaea67370109bfcd7fb54b71e37a60ccbfc23b3b593de06da6992a95c25312866e3b4d479de08cfd9a2b8f4964888b20dfacbda24254405aa4bc559fc38f3fea5d0c7343cdfd4f1548fc52e48a39cf790c6c14b9c2531668bee7333d56a1c46cf2bc0286402504f80925668f996d0fdef605dc0f0da6ced03b4f78e13ad4c710afbbd15232abc46e453492eb8ad8db63016b69018c96951ac55c5cea1189d6c206938b463bb8644a9d7a656cd551b9b871e5ace6e44b0ae0816a8c35b8a052cf130512b"
 }
